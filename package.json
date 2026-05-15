@@ -1,0 +1,19 @@
+{
+  "name": "groq-ai-chatbot",
+  "version": "1.0.0",
+  "description": "A professional AI chatbot UI powered by the Groq chat completions API.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "chatbot",
+    "groq",
+    "ai"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
